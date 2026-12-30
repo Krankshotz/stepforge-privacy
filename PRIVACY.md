@@ -42,7 +42,7 @@ The game asks "Join the weekly board?" once. Until you tap Join, it sends nothin
 
 - your hero's name, class, level and place on the map, and your **step total for the week** (never single days, never times or locations). Everyone on the board can see these;
 - your friends list, made with friend codes you share yourself or friend requests you accept, and the requests you sent, got, turned down or blocked. Everyone on the board can send you a request, or invite you to their group. You join only if you accept, and joining makes you friends with everyone in that group. Your friends see whether you have the game open right now;
-- if you report a player's name: who you are, which player it is, the name you saw and the time. Only the developer sees reports. A report is deleted when your account or theirs is deleted; one older than 90 days is deleted when the next new report comes in;
+- if you report a player's name: who you are, which player it is, the name you saw, the reason you picked and the time. Only the developer sees reports. Each one is also emailed to the game's own Gmail, by Google. On the server a report is deleted when your account or theirs is deleted; one older than 90 days is deleted when the next new report comes in. The email stays in that mailbox until we delete it; write to the contact below to have it deleted sooner;
 - a random key your phone makes for itself, so a new sign-in on the same phone finds your account again. Only a scrambled form of it is kept;
 - your hero's gear, talents and other game numbers, so friends can bring your hero to their gate fights, and the moves, marks and ready-made messages you pick in a live fight (these are not kept);
 - the rewards you earn by helping friends;
@@ -68,6 +68,7 @@ Only your own account can read your saved hero. It is kept by Supabase, over an 
 ## Deleting your data
 
 - Settings \> Account \> Online data \> Delete removes your online account, step totals, friends, friend code, lent hero, Google details, saved hero and its older copies from the server at once. Your game on the phone stays.
+- Emails about reported names are not deleted by that button. They stay in the game's Gmail until we delete them; write to the contact below to have them deleted sooner.
 - Do that before you uninstall: uninstalling deletes the game on your phone, not your online data. If you already uninstalled, write to the contact below with your hero's name or friend code, or sign in on another phone and delete it there.
 - Android Settings \> Apps \> Stepforge \> Storage \> Clear storage deletes it and starts a new game.
 - Removing Stepforge's permissions in Health Connect stops all reading; what the game already counted stays in your game until you delete it as above.
