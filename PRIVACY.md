@@ -6,7 +6,7 @@ Last updated: December 31, 2026
 
 ## The short version
 
-Stepforge turns your steps, workouts and sleep into progress in a game. Your heart rate and how long you slept stay on your phone. If you say yes to the weekly board, your step total for the week and a few facts about your hero go online so other players can see them. If you sign in with Google, your hero is also saved online so you can play it on another phone. If you tell us the camera counted wrong, the body points of that set are sent to us, never video. There are no ads, and nothing is sold.
+Stepforge turns your steps, workouts and sleep into progress in a game. Your heart rate and how long you slept stay on your phone. If you say yes to the weekly board, your step total for the week and a few facts about your hero go online so other players can see them. If you sign in with Google, your hero is also saved online so you can play it on another phone. If you tell us the camera counted wrong, the body points of that set are sent to us, never video. The game sends us short reports about errors, fight results and sync trouble, without your name or activity numbers; you can turn them off in Settings. There are no ads, and nothing is sold.
 
 ## What the game reads from Health Connect
 
@@ -42,9 +42,19 @@ If you allow it, the game sends one reminder a day at the time you pick in Setti
 
 Your progress, and the daily totals the game worked out from your activity, are saved on your phone inside the app. Unless you sign in with Google (see below), your saved game is not sent to us. If Android backup is on for your Google account, Android includes the app's data in that backup, like any other app's data.
 
+## Game reports
+
+The game sends us short reports by itself so we can fix problems and balance fights, whether or not you play online. You can turn them all off in Settings > Account > Game reports.
+
+- **Errors:** when the game itself goes wrong. The game's build number, the error's technical words and place in the code, the screen you were on, and your versions of Android and its web view.
+- **Fights:** how a fight ended. The build number, which fight it was, your hero's class and level, whether you won, lost, fled or left, and whether friends fought with you.
+- **Sync trouble:** when your watch or ring app was opened from the game but its steps didn't arrive. The build number, which app it was, and whether it had sent nothing at all or just nothing new.
+
+They hold no name, account or ID, and no step, sleep or workout numbers. We keep only daily counts, such as "this fight was lost 4 times by level 8 Mages", and delete them after 90 days. Reports go to our hosting provider, Supabase, over an encrypted connection; like any online service, it sees your internet address when they arrive. Because a report is not linked to you, we can't look up or delete the reports of one person.
+
 ## Online play (only if you join)
 
-The game asks "Join the weekly board?" once. Until you tap Join, it sends nothing about you or your activity. If you join, it sends:
+The game asks "Join the weekly board?" once. Until you tap Join, it sends nothing for online play. If you join, it sends:
 
 - your hero's name, class, level and place on the map, and your **step total for the week** (never single days, never times or locations). Everyone on the board can see these;
 - your friends list, made with friend codes you share yourself or friend requests you accept, and the requests you sent, got, turned down or blocked. Everyone on the board can send you a request, or invite you to their group. You join only if you accept, and joining makes you friends with everyone in that group. Your friends see whether you have the game open right now;
