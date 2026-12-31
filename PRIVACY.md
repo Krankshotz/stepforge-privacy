@@ -2,11 +2,11 @@
 
 # Stepforge privacy policy
 
-Last updated: December 30, 2026
+Last updated: December 31, 2026
 
 ## The short version
 
-Stepforge turns your steps, workouts and sleep into progress in a game. Your heart rate and how long you slept stay on your phone. If you say yes to the weekly board, your step total for the week and a few facts about your hero go online so other players can see them. If you sign in with Google, your hero is also saved online so you can play it on another phone. There are no ads, and nothing is sold.
+Stepforge turns your steps, workouts and sleep into progress in a game. Your heart rate and how long you slept stay on your phone. If you say yes to the weekly board, your step total for the week and a few facts about your hero go online so other players can see them. If you sign in with Google, your hero is also saved online so you can play it on another phone. If you tell us the camera counted wrong, the body points of that set are sent to us, never video. There are no ads, and nothing is sold.
 
 ## What the game reads from Health Connect
 
@@ -26,7 +26,13 @@ The Sprint quick quest and the short walks in some quests count steps with your 
 
 ## The camera
 
-The body and stretch Trials (such as push-ups, squats, planks and stretches) use your phone's camera to count your reps or time your hold. The camera is asked for when you start one and is turned off when it ends. Pose detection runs on your phone. The video is never saved and never leaves your phone: only the number of reps or seconds is kept.
+The body and stretch Trials (such as push-ups, squats, planks and stretches) use your phone's camera to count your reps or time your hold. The camera is asked for when you start one and is turned off when it ends. Pose detection runs on your phone. The video is never saved and never leaves your phone. The game keeps only the number of reps or seconds. The one exception is a set you choose to send us with "Feedback" (see below), and that never includes video or pictures.
+
+## When the camera counts wrong
+
+After a camera set you can tap "Feedback" and tell us if it missed reps, counted extra or counted too late. Nothing is sent until you tap one of those. We get: the exercise, the number the camera counted, which answer you tapped, the game's build number, and the position of 12 body points (shoulders, elbows, hands, hips, knees and feet) during that set, as plain numbers. No video, no picture, no points on your face.
+
+We use it only to make the counting better. It never changes your result. It holds no name, account or ID, and is deleted after 180 days. It goes to our hosting provider, Supabase, over an encrypted connection; like any online service, it sees your internet address when it arrives. Because a set is not linked to you, we can't look up or delete the sets of one person.
 
 ## Notifications
 
