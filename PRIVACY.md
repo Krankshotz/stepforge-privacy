@@ -2,7 +2,7 @@
 
 # Stepforge privacy policy
 
-Last updated: December 31, 2026
+Last updated: January 1, 2027
 
 ## The short version
 
@@ -60,13 +60,14 @@ The game asks "Join the weekly board?" once. Until you tap Join, it sends nothin
 - your friends list, made with friend codes you share yourself or friend requests you accept, and the requests you sent, got, turned down or blocked. Everyone on the board can send you a request, or invite you to their group. You join only if you accept, and joining makes you friends with everyone in that group. Your friends see whether you have the game open right now;
 - if you report a player's name: who you are, which player it is, the name you saw, the reason you picked and the time. Only the developer sees reports. Each one is also emailed to the game's own Gmail, by Google. On the server a report is deleted when your account or theirs is deleted; one older than 90 days is deleted when the next new report comes in. The email stays in that mailbox until we delete it; write to the contact below to have it deleted sooner;
 - a random key your phone makes for itself, so a new sign-in on the same phone finds your account again. Only a scrambled form of it is kept;
-- your hero's gear, talents and other game numbers, so friends can bring your hero to their gate fights, and the moves, marks and ready-made messages you pick in a live fight (these are not kept);
+- your hero's gear, talents and other game numbers, so friends can look at your hero, bring it to their gate fights and duel it, and the moves, marks and ready-made messages you pick in a live fight (these are not kept);
 - the rewards you earn by helping friends;
 - if you join a group: your exact place on the road, when you last had the game open, and what you added to this week's group goal (such as push-ups, steps or stretching minutes, as one number for the week). Only the people in your group (5 at most) can see these. You can leave the group at any time, and these are then deleted. Messages you pick from the game's list go straight to group members who have the game open and are not kept;
 - if you take part in a friend's challenge, or start one: the exercise and how many you did in it. Only the people in that challenge see it. It stops showing after 3 days and is deleted after that;
+- if you duel a friend for push-ups: who the two of you are, the push-ups agreed on, who won, and how many the loser has done. Only the two of you see these. Your group sees who wears its crown. An unpaid duel stays until it is paid or the winner lets it go. A finished one stops showing after 7 days; once it is 30 days old it is deleted the next time any player starts a duel like this;
 - if you allow notifications: an address for your phone, made by Google's Firebase, so a friend's invite can reach you when the game is closed. The invite (the other player's hero name, and the fight, the challenge, or that it is a friend request or for a group) goes through Google. It can come from a player you do not know yet; Settings \> Notifications \> Friend invites turns friend requests and group invites off. Other players never see the address.
 
-You do not need to sign up: unless you sign in with Google, the game makes an anonymous account for your phone, with no email or phone number. The data is kept by our hosting provider, Supabase, and travels over an encrypted connection. Like any online service, Supabase sees your internet address when the game connects. We use the data only to run the board, friends and friend fights. We do not sell it or use it for ads.
+You do not need to sign up: unless you sign in with Google, the game makes an anonymous account for your phone, with no email or phone number. The data is kept by our hosting provider, Supabase, and travels over an encrypted connection. Like any online service, Supabase sees your internet address when the game connects. We use the data only to run the board, friends, friend fights and duels. We do not sell it or use it for ads.
 
 You can leave the board at any time (Friends \> Ranks \> Leave), or delete everything (see "Deleting your data").
 
